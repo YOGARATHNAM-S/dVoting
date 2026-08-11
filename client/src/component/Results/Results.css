@@ -1,0 +1,71 @@
+.container-winner {
+  width: min(100% - 32px, 760px);
+  padding: 26px;
+  margin: 24px auto;
+  overflow: auto;
+  background: #ffffff;
+  border: 1px solid #bbf7d0;
+  border-radius: 8px;
+  box-shadow: 0 18px 45px rgba(15, 23, 42, 0.08);
+}
+
+.winner-slogan {
+  padding: 8px 0;
+  color: #0f766e;
+  font-size: 1.18em;
+  font-weight: 700;
+  margin: 7px 0;
+  text-align: justify;
+  overflow: auto;
+}
+
+.winner-info {
+  width: calc(100% - 190px);
+  max-height: 180px;
+  display: inline-block;
+  margin-right: 16px;
+  overflow: auto;
+  vertical-align: top;
+}
+
+.winner-votes {
+  width: 168px;
+  padding: 16px;
+  display: inline-block;
+  margin-left: 0;
+  background: #ecfdf5;
+  border: 1px solid #bbf7d0;
+  border-radius: 8px;
+  vertical-align: top;
+}
+
+.winner-tag {
+  text-align: left;
+  color: #15803d;
+  font-weight: 800;
+}
+
+.votes-tag {
+  text-align: left;
+  color: #64748b;
+  font-weight: 700;
+}
+
+.vote-count {
+  margin-top: 8px;
+  padding: 3px;
+  font-size: 48px;
+  font-weight: 800;
+  color: #0f766e;
+  overflow-y: auto;
+  text-align: center;
+}
+
+@media all and (max-width: 650px) {
+  .winner-info,
+  .winner-votes {
+    width: 100%;
+    display: block;
+    margin: 0 0 14px;
+  }
+}

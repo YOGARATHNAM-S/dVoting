@@ -1,0 +1,119 @@
+li {
+  list-style-type: none;
+}
+
+nav {
+  min-height: 72px;
+  padding: 0 32px;
+  display: flex;
+  justify-content: space-between;
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  align-items: center;
+  background: rgba(255, 255, 255, 0.9);
+  border-bottom: 1px solid rgba(217, 226, 239, 0.9);
+  backdrop-filter: blur(18px);
+}
+
+nav a {
+  text-decoration: none;
+}
+
+nav .header,
+nav .header a {
+  color: #0f172a;
+  font-size: 22px;
+  font-weight: 800;
+  text-transform: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+}
+
+nav .header i,
+nav .header a i {
+  color: #0f766e;
+}
+
+nav .header:hover {
+  cursor: pointer;
+}
+
+nav .navbar-links {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 8px;
+  width: auto;
+  cursor: pointer;
+}
+
+nav .navbar-links a {
+  min-height: 42px;
+  padding: 11px 14px;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  border-radius: 8px;
+  color: #475569;
+  font-size: 15px;
+  font-weight: 700;
+  text-transform: capitalize;
+}
+
+nav .navbar-links a:hover {
+  color: #0f172a;
+  background: #eef4ff;
+}
+
+nav .burger-menu {
+  width: 44px;
+  height: 44px;
+  display: none;
+  place-items: center;
+  border-radius: 8px;
+  color: #0f172a;
+  cursor: pointer;
+}
+
+.nav-active {
+  color: #0f766e !important;
+  background: #e6f7f5;
+}
+
+@media all and (max-width: 840px) {
+  nav {
+    padding: 0 18px;
+  }
+
+  nav .burger-menu {
+    display: grid;
+  }
+
+  nav .navbar-links {
+    width: min(320px, calc(100vw - 32px)) !important;
+    display: block;
+    position: absolute;
+    top: calc(100% + 10px);
+    right: 16px;
+    left: auto;
+    padding: 10px;
+    background: #ffffff;
+    border: 1px solid #d9e2ef;
+    border-radius: 8px;
+    box-shadow: 0 18px 45px rgba(15, 23, 42, 0.12);
+    transform: translateX(120%);
+    transition: transform 0.2s ease;
+  }
+
+  nav .navbar-links li {
+    padding: 0;
+    border-top: 0;
+  }
+
+  nav .navbar-links a {
+    width: 100%;
+    justify-content: flex-start;
+  }
+}

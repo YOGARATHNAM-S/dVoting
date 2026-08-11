@@ -1,0 +1,70 @@
+h2,
+h3 {
+  padding: 10px 0;
+  margin: auto;
+  text-align: left;
+}
+
+small {
+  color: #64748b;
+  font-size: 0.95rem;
+}
+
+p {
+  margin: 1px;
+  padding: 3px 0;
+}
+
+.contact {
+  color: #64748b;
+}
+
+.slogan {
+  color: #0f766e;
+  font-size: 1.2em;
+  font-weight: 700;
+  margin: 8px 0;
+}
+
+.discription {
+  padding: 10px 0;
+  text-align: justify;
+  max-height: 132px;
+  overflow: auto;
+  line-height: 1.6;
+}
+
+.candidate-info {
+  width: calc(100% - 180px);
+  float: left;
+  margin-left: 0;
+  padding: 18px;
+  background-color: #f8fafc;
+  border: 1px solid #d9e2ef;
+  border-radius: 8px;
+}
+
+.vote-btn-container {
+  width: 160px;
+  float: right;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 18px 0 18px 18px;
+}
+
+.vote-bth {
+  width: 100%;
+  height: 52px;
+  font-size: 1rem;
+}
+
+@media all and (max-width: 900px) {
+  .candidate-info,
+  .vote-btn-container {
+    width: 100%;
+    height: auto;
+    float: none;
+    padding: 16px;
+  }
+}

@@ -1,0 +1,9 @@
+.start-btn {
+  display: block;
+  padding: 14px 22px;
+  margin: 10px auto;
+  min-width: 220px;
+  text-align: center;
+  width: auto;
+  align-self: center;
+}

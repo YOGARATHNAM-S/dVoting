@@ -1,0 +1,44 @@
+.form {
+  width: min(100%, 520px);
+  margin: 18px auto;
+  padding: 24px;
+  overflow: auto;
+  background: #ffffff;
+  border: 1px solid #d9e2ef;
+  border-radius: 8px;
+  box-shadow: 0 18px 45px rgba(15, 23, 42, 0.08);
+}
+
+.input-ac {
+  margin: 8px 0 0;
+  padding: 13px 14px;
+  display: block;
+  width: 100%;
+}
+
+.label-ac {
+  display: block;
+  margin: 0 0 14px;
+  padding: 0;
+  color: #334155;
+  font-weight: 700;
+}
+
+.btn-add {
+  min-width: 170px;
+  width: auto;
+  padding: 13px 20px;
+  float: right;
+  margin: 16px 0 0;
+}
+
+@media all and (max-width: 500px) {
+  .input-ac,
+  .btn-add {
+    width: 100%;
+  }
+
+  .btn-add {
+    float: none;
+  }
+}

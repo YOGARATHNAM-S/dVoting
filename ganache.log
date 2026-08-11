@@ -1,0 +1,518 @@
+ganache v7.9.2 (@ganache/cli: 0.10.2, @ganache/core: 0.10.2)
+Starting RPC server
+
+Available Accounts
+==================
+(0) 0x296db4e085F6E537500969F92f363335b5C172bf (1000 ETH)
+(1) 0xB6ee5746891b69c0154d2CA11EdCB7b4Bc558c21 (1000 ETH)
+(2) 0xF70Dc1d5e2cC3bB36cC5D808F957f689170998B6 (1000 ETH)
+(3) 0x70500B3F187E507AC40D91a252aD6A80e0c6270D (1000 ETH)
+(4) 0xd944C648d0f6d87C633Bed8f8161a7b6822AB625 (1000 ETH)
+(5) 0x67b49Dfe849c0b91D18d03F6528858b39aFBF867 (1000 ETH)
+(6) 0xD2454019932956D9B610950aF3C72143Aa5AaA6e (1000 ETH)
+(7) 0x679dBae613D9a4DE118C0B4b900139D9915e4c29 (1000 ETH)
+(8) 0xEFCF08BC94Ca3Da72b9C9217989a683ef5c380C6 (1000 ETH)
+(9) 0xC1e42b1C18439F500C13B687E824Fc1d126C689F (1000 ETH)
+
+Private Keys
+==================
+(0) 0x1784d35a57defd506b8a503a1591d47a084e19b80ce0c47a1a83634d81d1708b
+(1) 0x7f8778af3e4d304e9333d85877552bcacd30bcff5cbcce800c62c53ef985bca5
+(2) 0x15d18e44d63fdea8131c4c5c45ada31ff1244326120c2b2121fe409283cae483
+(3) 0x9ae24d1c267efd05c1aa5fb7742e1c56750cbd3ba0e763b2a7e48fb34f4e5454
+(4) 0xb683370ee3259c6b6b6bfea479208f095755ef8e418184ab712fae5c176cfde9
+(5) 0x2362fb6655b5e8387f764a852a6b79546c5ff89bdeec072d17570b2e6846ae89
+(6) 0x22cd0c348b1c7e2947ab9153ad5c4b51580687773b0c2ff5e75fcdc54b95575f
+(7) 0x7c45e99fd19fae1d95eaa8d3de81af197b61df6725e199115ad118d1a3b50f82
+(8) 0x19071c008b2bea83d6d0c47ff3523628b1ee80fb82903073f565a468974dd17a
+(9) 0xd27bfc5ea9c15d7b1013caa8b9e9600b5bcc1670c4bc554724a19e237986ce17
+
+HD Wallet
+==================
+Mnemonic:      need place curious kick ridge merit aim service decide wrestle define polar
+Base HD Path:  m/44'/60'/0'/0/{account_index}
+
+Default Gas Price
+==================
+2000000000
+
+BlockGas Limit
+==================
+30000000
+
+Call Gas Limit
+==================
+50000000
+
+Chain
+==================
+Hardfork: shanghai
+Id:       1337
+
+RPC Listening on 127.0.0.1:8545
+eth_blockNumber
+net_version
+eth_accounts
+eth_getBlockByNumber
+eth_accounts
+net_version
+eth_getBlockByNumber
+eth_getBlockByNumber
+net_version
+eth_getBlockByNumber
+eth_estimateGas
+net_version
+eth_blockNumber
+eth_getBlockByNumber
+eth_sendTransaction
+
+  Transaction: 0x4a4bbdb318915627ee5a3f4539dc36a232f0e2c07a287383f554b397ce446850
+  Contract created: 0xb19b97fd12896cf86d76ea60362cc6eeed19f5fd
+  Gas usage: 165507
+  Block number: 1
+  Block time: Sun Aug 09 2026 19:01:43 GMT+0530 (India Standard Time)
+
+eth_getTransactionReceipt
+eth_getCode
+eth_getTransactionByHash
+eth_getBlockByNumber
+eth_getBalance
+eth_getBlockByNumber
+eth_getBlockByNumber
+eth_sendTransaction
+
+  Transaction: 0xe04968610798aa4511a2a187ed23838ccdecc5ebb71718c10f73e7fe22aac3b8
+  Gas usage: 45741
+  Block number: 2
+  Block time: Sun Aug 09 2026 19:01:44 GMT+0530 (India Standard Time)
+
+eth_getTransactionReceipt
+eth_getBlockByNumber
+eth_accounts
+net_version
+eth_getBlockByNumber
+eth_getBlockByNumber
+net_version
+eth_getBlockByNumber
+eth_estimateGas
+net_version
+eth_blockNumber
+eth_getBlockByNumber
+eth_sendTransaction
+
+  Transaction: 0xa192a21ff138ba651bbc711aeadaf578ac3262e8199ec23213af6e6aa9e30fac
+  Contract created: 0xb4efedee7f6a0d21fcbfd2f72ec03d4675352ff4
+  Gas usage: 1729970
+  Block number: 3
+  Block time: Sun Aug 09 2026 19:01:44 GMT+0530 (India Standard Time)
+
+eth_getTransactionReceipt
+eth_getCode
+eth_getTransactionByHash
+eth_getBlockByNumber
+eth_getBalance
+eth_getBlockByNumber
+eth_getBlockByNumber
+eth_sendTransaction
+
+  Transaction: 0x784dec33075fcaf7cc13f64a9de61108e4482295245e735b6135495e39618bda
+  Gas usage: 28641
+  Block number: 4
+  Block time: Sun Aug 09 2026 19:01:44 GMT+0530 (India Standard Time)
+
+eth_getTransactionReceipt
+net_version
+eth_chainId
+eth_accounts
+eth_getCode
+eth_accounts
+net_version
+eth_chainId
+eth_getCode
+eth_call
+eth_call
+eth_call
+eth_call
+eth_call
+eth_accounts
+net_version
+eth_chainId
+eth_getCode
+eth_call
+eth_call
+eth_accounts
+net_version
+eth_chainId
+eth_getCode
+eth_call
+eth_call
+eth_call
+eth_accounts
+net_version
+eth_chainId
+eth_getCode
+eth_call
+eth_call
+eth_gasPrice
+eth_sendTransaction
+
+  Transaction: 0x63d951dc9c9964410d23e3ca6dad68d46610d1f39317a42e2dece5d9040b6d87
+  Gas usage: 97226
+  Block number: 5
+  Block time: Sun Aug 09 2026 21:14:05 GMT+0530 (India Standard Time)
+
+eth_getTransactionReceipt
+eth_accounts
+net_version
+eth_chainId
+eth_getCode
+eth_call
+eth_call
+eth_call
+eth_accounts
+net_version
+eth_chainId
+eth_getCode
+eth_call
+eth_call
+eth_call
+eth_call
+eth_call
+eth_accounts
+net_version
+eth_chainId
+eth_getCode
+eth_call
+eth_call
+eth_call
+eth_call
+eth_call
+eth_call
+eth_accounts
+net_version
+eth_chainId
+eth_getCode
+eth_call
+eth_call
+eth_call
+eth_call
+eth_call
+eth_accounts
+net_version
+eth_chainId
+eth_getCode
+eth_call
+eth_call
+eth_call
+eth_accounts
+net_version
+eth_chainId
+eth_getCode
+eth_call
+eth_call
+eth_call
+eth_accounts
+net_version
+eth_chainId
+eth_getCode
+eth_call
+eth_call
+eth_call
+eth_call
+eth_call
+eth_call
+eth_accounts
+net_version
+eth_chainId
+eth_getCode
+eth_call
+eth_call
+eth_call
+eth_call
+eth_call
+eth_call
+eth_accounts
+net_version
+eth_chainId
+eth_getCode
+eth_call
+eth_call
+eth_call
+eth_call
+eth_call
+eth_call
+eth_accounts
+net_version
+eth_chainId
+eth_getCode
+eth_call
+eth_call
+eth_call
+eth_call
+eth_call
+eth_call
+eth_accounts
+net_version
+eth_chainId
+eth_getCode
+eth_call
+eth_call
+eth_call
+eth_accounts
+net_version
+eth_chainId
+eth_getCode
+eth_call
+eth_call
+eth_call
+eth_call
+eth_call
+eth_accounts
+net_version
+eth_chainId
+eth_getCode
+eth_call
+eth_call
+eth_call
+eth_call
+eth_call
+eth_call
+eth_accounts
+net_version
+eth_chainId
+eth_getCode
+eth_call
+eth_call
+eth_call
+eth_call
+eth_call
+eth_accounts
+net_version
+eth_chainId
+eth_getCode
+eth_call
+eth_call
+eth_call
+eth_accounts
+net_version
+eth_chainId
+eth_getCode
+eth_call
+eth_call
+eth_call
+eth_accounts
+net_version
+eth_chainId
+eth_getCode
+eth_call
+eth_call
+eth_call
+eth_call
+eth_call
+eth_accounts
+net_version
+eth_chainId
+eth_getCode
+eth_call
+eth_call
+eth_call
+eth_call
+eth_call
+eth_call
+eth_accounts
+net_version
+eth_chainId
+eth_getCode
+eth_call
+eth_call
+eth_call
+eth_call
+eth_accounts
+net_version
+eth_chainId
+eth_getCode
+eth_call
+eth_call
+eth_call
+eth_accounts
+net_version
+eth_chainId
+eth_getCode
+eth_call
+eth_call
+eth_call
+eth_accounts
+net_version
+eth_chainId
+eth_getCode
+eth_call
+eth_call
+eth_call
+eth_call
+eth_call
+eth_accounts
+net_version
+eth_chainId
+eth_getCode
+eth_call
+eth_call
+eth_call
+eth_call
+eth_call
+eth_call
+eth_accounts
+net_version
+eth_chainId
+eth_getCode
+eth_call
+eth_call
+eth_call
+eth_call
+eth_call
+eth_accounts
+net_version
+eth_chainId
+eth_getCode
+eth_call
+eth_call
+eth_call
+eth_accounts
+net_version
+eth_chainId
+eth_getCode
+eth_call
+eth_call
+eth_call
+eth_accounts
+net_version
+eth_chainId
+eth_getCode
+eth_call
+eth_call
+eth_call
+eth_accounts
+net_version
+eth_chainId
+eth_getCode
+eth_call
+eth_call
+eth_call
+eth_call
+eth_call
+eth_accounts
+net_version
+eth_chainId
+eth_getCode
+eth_call
+eth_call
+eth_call
+eth_call
+eth_call
+eth_accounts
+net_version
+eth_chainId
+eth_getCode
+eth_call
+eth_call
+eth_call
+eth_call
+eth_call
+eth_call
+eth_accounts
+net_version
+eth_chainId
+eth_getCode
+eth_call
+eth_call
+eth_call
+eth_call
+eth_call
+eth_call
+eth_accounts
+net_version
+eth_chainId
+eth_getCode
+eth_call
+eth_call
+eth_call
+eth_call
+eth_call
+eth_accounts
+net_version
+eth_chainId
+eth_getCode
+eth_call
+eth_call
+eth_call
+eth_accounts
+net_version
+eth_chainId
+eth_getCode
+eth_call
+eth_call
+eth_call
+eth_accounts
+net_version
+eth_chainId
+eth_getCode
+eth_call
+eth_call
+eth_call
+eth_accounts
+net_version
+eth_chainId
+eth_getCode
+eth_call
+eth_call
+eth_call
+eth_call
+eth_call
+eth_accounts
+net_version
+eth_chainId
+eth_getCode
+eth_call
+eth_call
+eth_call
+eth_call
+eth_call
+eth_accounts
+net_version
+eth_chainId
+eth_getCode
+eth_call
+eth_call
+eth_call
+eth_accounts
+net_version
+eth_chainId
+eth_getCode
+eth_call
+eth_call
+eth_call
+eth_accounts
+net_version
+eth_chainId
+eth_getCode
+eth_call
+eth_call
+eth_call
+eth_call
+eth_call
+eth_call
+eth_accounts
+net_version
+eth_chainId
+eth_getCode
+eth_call
+eth_call
+eth_call
+eth_call
+eth_call
+eth_accounts
+net_version
+eth_chainId
+eth_getCode
+eth_call
+eth_call
+eth_call

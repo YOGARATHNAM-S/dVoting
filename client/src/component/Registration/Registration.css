@@ -1,0 +1,48 @@
+.div-li {
+  display: inline-grid;
+  width: min(100%, 430px);
+  margin-right: 16px;
+}
+
+.input-r {
+  width: 100%;
+  margin: 8px 0 0;
+  padding: 13px 14px;
+  display: block;
+  overflow: auto;
+}
+
+.label-r {
+  margin: 0 0 14px;
+  padding: 0;
+  display: block;
+  color: #334155;
+  font-weight: 700;
+}
+
+.btn-add {
+  min-width: 180px;
+  width: auto;
+  padding: 13px 20px;
+  float: right;
+  margin: 16px 0 0;
+}
+
+.note {
+  width: 100%;
+  padding: 14px;
+  text-align: left;
+  max-height: none;
+  overflow: auto;
+  line-height: 1.6;
+  background: #f8fafc;
+  border: 1px solid #d9e2ef;
+  border-radius: 8px;
+}
+
+@media all and (max-width: 760px) {
+  .div-li,
+  .btn-add {
+    width: 100%;
+  }
+}
